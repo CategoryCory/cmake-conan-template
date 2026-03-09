@@ -1,6 +1,6 @@
 # cmake-conan-template
 
-This project is a template for a CMake project using Conan as a build system.
+This project is a template for a CMake project using Conan as a package manager.
 
 # Building and installing
 
